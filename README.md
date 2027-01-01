@@ -183,16 +183,16 @@
 
 ### ⚙️ Today's Question: Software Engineering
 
-**What is dependency injection and why use it?**
+**Explain Big O Notation in simple terms**
 
 <details>
 <summary>💡 Click to reveal answer</summary>
 
-> A technique where dependencies are passed to a class instead of creating them inside. Makes code more testable and loosely coupled.
+> Big O describes how an algorithm's performance scales as input size grows. O(1) = instant, O(n) = linear, O(n²) = slow for large data.
 
 </details>
 
-*Question #365 of 60*
+*Question #1 of 60*
 </div>
 <!-- END_DAILY_QA -->
 
